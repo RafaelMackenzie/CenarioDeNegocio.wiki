@@ -1,1 +1,0 @@
-[Figma](https://www.figma.com/file/QvVqnFxaz0z8bCFMKpxxCN/IA-Hub?node-id=0%3A1&t=V8S1SZRbw3gioNVn-1)
