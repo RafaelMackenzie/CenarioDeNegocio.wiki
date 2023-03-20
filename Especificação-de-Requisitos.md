@@ -37,7 +37,7 @@ RNF | A lógica de sistemas favoritados no topo   também se aplica a sistemas c
 RF | Na tela de conexões, devem   ser exibidos todas as conexões que envolvem o usuário, sendo      conexões criados pelo mesmo ou conexões envolvendo seus sistemas. | Média
 RNF | O   valor de conexões externas são exibidos nesta página além de seu tipo (por   uso, diária etc). | Média
 RNF | Os parametros das conexões também devem   ser exibidos. | Média
-Regra de Negócio | É possivel que sistemas recebam e retornem   0..*parâmetros, mas, no mínimo, requerem ou      retornam 1 valor. | Alta
+Regra de Negócio | É possivel que sistemas recebam e retornem   0..* parâmetros, mas, no mínimo, requerem ou      retornam 1 valor. | Alta
   |   |  
 RF | Na tela monetizar, é exibido todos os sistemas do   usuário além de todas as conexões      disponíveis em seus próprios   sistemas, possuindo a opção de alterar valor e o tipo de      monetização (gratuito, por   uso/conexão etc). | Alta
   |   |  
